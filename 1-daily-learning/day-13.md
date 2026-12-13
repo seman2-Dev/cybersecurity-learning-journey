@@ -1,28 +1,49 @@
 # Daily Learning Log — Day 13
 
-**Date:** 2026-12-14
-**Platform:** TryHackMe / GitHub
+**Date:** 2026-12-13
+**Platform:** TryHackMe (Advent of Cyber 2026)
 **Day:** Day 13
 
 ## Today's Activities
 
-- **Task:** Repository Setup & Backfilling Documentation
-- **Learning Category:** Portfolio Development & Knowledge Management
+- **Room:** Neighbourhood Watch (AoC Day 13 - SOC Fundamentals)
+- **Tasks Completed:** Completed all 5 checkpoints (Events, Alert Queue, Blackout, Hand-off).
+- **Learning Category:** SOC / SIEM / Incident Response
 
-## What I Did Today
+## What I Learned
 
-1. Reviewed all 50+ completed TryHackMe room badges.
-2. Structured the GitHub repository (`cybersecurity-learning-journey`).
-3. Created comprehensive Markdown files for foundational rooms, AoC challenges, and SOC investigations.
-4. Updated the `README.md` and `progress.md` to reflect the massive 50+ room milestone.
+1. **Data Hierarchy:** Differentiating between an Event, a Log, an Alert, and an Incident.
+2. **SIEM Basics:** How Host and Network logs are collected and correlated by a SIEM to generate alerts.
+3. **Triage Logic:** How to close a False Positive (using maintenance schedules as evidence) and how to escalate a True Positive.
+4. **Hand-off Reporting:** Structuring a professional hand-off note for the next analyst.
+
+## Practical Experience
+
+I handled two scenarios in the "Wareville Watch" SIEM interface:
+
+- **Generator Alert:** Identified as Expected Activity by cross-referencing the maintenance schedule and closed it.
+- **Grid Controller Blackout:** Identified a connection to an unapproved IP (`10.10.24.19`) that repeated 3 times before the heartbeat stopped. Escalated the case for further investigation without jumping to conclusions.
+
+## Challenges Faced
+
+- Distinguishing whether to declare a "Confirmed Attack" or just "Escalate for Investigation" based on limited logs.
+
+## How I Solved Them
+
+- Applied the SOC rule: An alert is a question, not a verdict. Without proof of *who* and *how*, it must be escalated as a lead.
 
 ## Key Takeaways
 
-- Documenting 50+ rooms proves consistency and dedication to cybersecurity.
-- A well-organized portfolio is just as important as technical skills for landing a SOC Analyst role.
+- **Context is king:** Always check approved destinations and maintenance schedules before escalating.
+- **Facts over assumptions:** A hand-off report should state what happened (unapproved IP, lost heartbeat), not who did it.
+
+## 📂 Related Documentation
+
+- 🔗 [Full Room Documentation: Neighbourhood Watch (Day 13)](../../02-tryhackme-rooms/Neighbourhood-Watch-AoC-Day13.md)
 
 ## Progress
 
-- [x] Repository Initialized
-- [x] All 13 Days Documented
-- [x] GitHub Push (Pending)
+- [x] Room Completed
+- [x] Flag Captured
+- [x] Notes Updated
+- [x] Practical Work Documented
