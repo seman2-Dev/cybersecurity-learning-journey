@@ -1,59 +1,49 @@
 # Daily Learning Log — Day 03
 
-**Date:** 2026-12-05
-**Platform:** TryHackMe
+**Date:** 2026-12-03 (Approx)
+**Platform:** TryHackMe (Advent of Cyber 2026)
 **Day:** Day 03
 
 ## Today's Activities
 
-- **Room:** Windows Fundamentals Part 1
-- **Tasks Completed:** Windows architecture, NTFS, permissions, registry, Event Viewer
-- **Learning Category:** Windows Security
+- **Room:** Gone Phishing (AoC Day 3)
+- **Tasks Completed:** Analyzed a phishing email campaign and the psychology behind social engineering.
+- **Learning Category:** Phishing / Social Engineering
 
 ## What I Learned
 
-1. Windows file system (NTFS) and permission model
-2. Windows Registry basics (`HKLM`, `HKCU`)
-3. **Event Viewer** — important log categories
-4. Key Windows Event IDs:
-   - **4624** — Successful logon
-   - **4625** — Failed logon
-   - **4688** — Process creation
-   - **4720** — User account created
-5. Services and processes overview
+1. **Phishing is Social Engineering:** It targets human trust, not software. It bypasses security by convincing people to click links or approve payments.
+2. **The 3 Psychological Levers:**
+   - **Authority:** Pretending to be a boss/employer.
+   - **Temptation:** Offering free gifts/days off.
+   - **Urgency:** Forcing people to act fast.
+3. **AI's role in Phishing:** Attackers use AI to remove the "sameness" from mass emails, making personalized phishing attacks much harder to detect.
+4. **The Human Firewall:** Technology (spam filters) cannot catch everything. The user is the last line of defense.
 
 ## Tools & Technologies
 
-- Windows Event Viewer
-- `net user`, `net localgroup`, `tasklist`, `taskkill`
+- TryHackMe Interactive Interface
+- Email Analysis (Conceptual)
 
 ## Practical Experience
 
-Opened Event Viewer and filtered Security logs by Event ID 4624 and 4625. Identified successful vs failed logon attempts.
+I investigated the "Gone Phishing" incident in Wareville, where a fake email offering a paid December off tricked the whole town. I analyzed the email structure to identify the persuasion techniques (Authority, Temptation, Urgency) and understood why even smart people fall for it, comparing it to the real-life $120 million Google/Facebook scam.
 
 ## Challenges Faced
 
-- Too many Event IDs to remember.
-
-## How I Solved Them
-
-Created a cheatsheet with the top 10 Event IDs used in SOC work.
+- Realizing that technical skills are useless if the user is socially engineered into giving up credentials.
 
 ## Key Takeaways
 
-- Event IDs are crucial for SOC investigations.
-- Failed logons (4625) repeated = possible brute force.
+- Always verify the sender through a second channel if an email creates panic or extreme excitement.
+- Never let AI-generated phishing make you complacent; look for the psychological levers instead of just grammatical errors.
 
-## Further Learning
+## 📂 Related Documentation
 
-- Sysmon event IDs
-- Windows Event Log analysis for SOC
+- 🔗 [Full Room Documentation: Gone Phishing (Day 03)](../../02-tryhackme-rooms/AoC-Day03-Gone-Phishing.md)
 
 ## Progress
 
 - [x] Room Completed
+- [x] Flag Captured
 - [x] Notes Updated
-- [x] Practical Work Documented
-
----
-
