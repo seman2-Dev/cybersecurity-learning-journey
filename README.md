@@ -33,10 +33,17 @@ I am an aspiring **SOC Analyst** documenting my daily learning, practical invest
 
 | Metric | Count |
 | -------- | ------- |
-| Total Learning Days | 10 |
-| Rooms Completed | 6+ |
-| SOC Simulations | 2 |
+| Total Learning Days | 13 |
+| Rooms Completed | 50+ |
+| SOC Simulations | 3+ |
 | Investigation Reports | 3 |
+
+### 🏅 Major Milestones
+
+- ✅ Completed 50+ TryHackMe Rooms.
+- ✅ Finished multiple Advent of Cyber challenges.
+- ✅ Mastered SOC Simulator and Alert Triage workflows.
+- ✅ Built a complete Cybersecurity Learning Portfolio on GitHub.
 
 ## 🧠 Learning Philosophy
 
