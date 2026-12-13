@@ -1,54 +1,49 @@
 # Daily Learning Log — Day 02
 
-**Date:** 2026-12-04
-**Platform:** TryHackMe
+**Date:** 2026-12-02 (Approx)
+**Platform:** TryHackMe (Advent of Cyber 2026)
 **Day:** Day 02
 
 ## Today's Activities
 
-- **Room:** Networking Basics
-- **Tasks Completed:** OSI model, TCP/IP, DNS, HTTP/HTTPS
-- **Learning Category:** Networking
+- **Room:** Key Under the Mat (AoC Day 2)
+- **Tasks Completed:** Analyzed weak password patterns and attacker cracking methods.
+- **Learning Category:** Password Security / Authentication
 
 ## What I Learned
 
-1. OSI 7 layers vs TCP/IP 4 layers
-2. TCP vs UDP differences (connection-oriented vs connectionless)
-3. DNS resolution process (recursive vs iterative)
-4. HTTP request/response cycle and status codes
-5. Common ports: 22 (SSH), 80 (HTTP), 443 (HTTPS), 53 (DNS)
+1. **The Anatomy of a Weak Password:** How keyboard walks (`qwerty`), personal data (`sarah1990`), and dictionary words make accounts vulnerable.
+2. **Attacker Techniques:**
+   - **Brute Force:** Trying all combinations.
+   - **Dictionary Attack:** Using wordlists.
+   - **Credential Stuffing:** Using leaked passwords on other sites.
+3. **Password Management:** The importance of Password Managers and MFA (Multi-Factor Authentication).
 
 ## Tools & Technologies
 
-- `ping`, `tracert`/`traceroute`
-- Wireshark (intro)
+- TryHackMe AoC Interface
+- Password concepts (Brute force, Dictionary attack)
 
 ## Practical Experience
 
-Captured DNS traffic in Wireshark and followed the DNS query → response flow. Identified TCP 3-way handshake (SYN, SYN-ACK, ACK).
+I investigated the elves' accounts in Wareville and identified why their passwords were failing. I found examples of "Keyboard walk patterns" and learned how a single leaked password (via Credential Stuffing) can compromise multiple systems if reused.
 
 ## Challenges Faced
 
-- Hard to remember all OSI layers.
-
-## How I Solved Them
-
-Created a mnemonic: **P**lease **D**o **N**ot **T**hrow **S**ausage **P**izza **A**way (Physical, Data Link, Network, Transport, Session, Presentation, Application).
+- Remembering the exact terminology for the different types of password attacks.
 
 ## Key Takeaways
 
-- Networking is fundamental for any SOC analyst.
-- Understanding TCP handshake helps detect port scans.
+- Password reuse is a massive risk (Credential Stuffing).
+- Always check if a password is part of a known data breach.
+- Long passphrases are better than short, complex passwords.
 
-## Further Learning
+## 📂 Related Documentation
 
-- TCP/IP deep dive
-- Wireshark filters
+- 🔗 [Full Room Documentation: Key Under the Mat (Day 02)](../../02-tryhackme-rooms/AoC-Day02-Key-Under-the-Mat.md)
 
 ## Progress
 
 - [x] Room Completed
+- [x] Flag Captured
 - [x] Notes Updated
-- [x] Practical Work Documented
-
----
