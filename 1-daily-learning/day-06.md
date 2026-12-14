@@ -1,63 +1,45 @@
 # Daily Learning Log — Day 06
 
-**Date:** 2026-12-08
-**Platform:** TryHackMe
+**Date:** 2026-12-06 (Approx)
+**Platform:** TryHackMe (Advent of Cyber 2026)
 **Day:** Day 06
 
 ## Today's Activities
 
-- **Room:** SOC Simulator — Scenario 01
-- **Tasks Completed:** Full investigation scenario — phishing email triage
-- **Learning Category:** SOC Simulation
+- **Room:** hLLM Alone (AoC Day 6)
+- **Tasks Completed:** Explored LLM mechanics and interacted with an AI chatbot (ELF).
+- **Learning Category:** Artificial Intelligence / LLM
 
 ## What I Learned
 
-1. Structured **SOC investigation workflow**
-2. How to use **SIEM-like interface** to search logs
-3. Alert prioritization using severity
-4. **Evidence collection** and documentation
-5. Reporting format for escalations
+1. **LLM Mechanics:** How LLMs act like advanced autocomplete using **Next-Token Prediction**.
+2. **The Transformer Architecture:** Why AI can read whole paragraphs at once and keep context, unlike older word-by-word models.
+3. **AI Hallucinations:** Why AI confidently generates false information and why I must always fact-check its output.
+4. **AI in Cyber Attacks:** How attackers use LLMs to scale personalized phishing campaigns (like the one that emptied Wareville).
 
 ## Tools & Technologies
 
-- Splunk-like log interface (simulated)
-- Email header viewer
-- VirusTotal
+- TryHackMe ELF (Everyday Language Friend) Chatbot
+- AI/LLM concepts
 
 ## Practical Experience
 
-**Scenario 01:** Multiple phishing alerts came in.
-
-- Prioritized by severity
-- Investigated each email header
-- Identified 1 true positive (spoofed sender) among 4 false positives
-- Documented findings in standard report
-- Escalated to Tier 2 with evidence
-
-Full report: [`04-simulations/soc-simulator/scenario-01/investigation-report.md`]
+I used the ELF chatbot to generate an out-of-office message. By analyzing its output, I understood that it was just predicting the next most probable token. I also asked it about Next-Token Prediction itself to observe how it explains concepts fluently, while keeping in mind the risk of hallucinations.
 
 ## Challenges Faced
 
-- Distinguishing legitimate marketing emails from phishing.
-
-## How I Solved Them
-
-Checked SPF/DKIM pass/fail status and domain age via WHOIS.
+- Grasping the concept of a "token" and how the Transformer reads all input simultaneously.
 
 ## Key Takeaways
 
-- Structure matters — follow a repeatable workflow.
-- Documentation is as important as investigation.
+- **Scale is no longer a giveaway:** AI can generate unique, perfect phishing emails for thousands of people instantly.
+- **Verify everything:** Never trust an AI's factual claims without external verification (due to hallucinations).
 
-## Further Learning
+## 📂 Related Documentation
 
-- Real Splunk queries
-- MITRE ATT&CK mapping
+- 🔗 [Full Room Documentation: hLLM Alone (Day 06)](../../02-tryhackme-rooms/AoC-Day06-hLLM-Alone.md)
 
 ## Progress
 
 - [x] Room Completed
 - [x] Notes Updated
-- [x] Practical Work Documented
-
----
