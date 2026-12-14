@@ -13,20 +13,21 @@
 ## What I Learned
 
 1. **Data Hierarchy:** Differentiating between an Event, a Log, an Alert, and an Incident.
-2. **SIEM Basics:** How Host and Network logs are collected and correlated by a SIEM to generate alerts.
-3. **Triage Logic:** How to close a False Positive (using maintenance schedules as evidence) and how to escalate a True Positive.
-4. **Hand-off Reporting:** Structuring a professional hand-off note for the next analyst.
+2. **SIEM Basics:** How Host and Network logs are collected and correlated to generate alerts.
+3. **Triage Logic:** How to close a False Positive (using maintenance schedules) and how to escalate a True Positive.
+4. **Timeline Analysis:** Reading event timelines chronologically to spot anomalies (e.g., an unapproved IP connection right before a system crash).
+5. **Evidence Pinning:** Identifying which specific log entries prove that an alert is worth investigating.
 
 ## Practical Experience
 
 I handled two scenarios in the "Wareville Watch" SIEM interface:
 
-- **Generator Alert:** Identified as Expected Activity by cross-referencing the maintenance schedule and closed it.
-- **Grid Controller Blackout:** Identified a connection to an unapproved IP (`10.10.24.19`) that repeated 3 times before the heartbeat stopped. Escalated the case for further investigation without jumping to conclusions.
+- **Generator Alert (08:05):** Cross-referenced with the maintenance schedule. Identified as Expected Activity and closed it with a valid reason.
+- **Grid Controller Blackout (08:15):** Analyzed the timeline. Spotted a connection to an unapproved IP (`10.10.24.19`) that repeated 3 times before the heartbeat stopped. I pinned these two events as evidence and escalated the case for further investigation without jumping to the conclusion that it was a confirmed attack.
 
 ## Challenges Faced
 
-- Distinguishing whether to declare a "Confirmed Attack" or just "Escalate for Investigation" based on limited logs.
+- Deciding whether to declare a "Confirmed Attack" or just "Escalate for Investigation" based on limited logs.
 
 ## How I Solved Them
 
