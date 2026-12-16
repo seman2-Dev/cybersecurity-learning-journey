@@ -2,9 +2,9 @@
 
 > A documented journey of learning cybersecurity through hands-on labs, practical investigations, and continuous skill development.
 
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Active-red?style=for-the-badge&logo=tryhackme)](https://tryhackme.com/p/YOUR_PROFILE_LINK)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/YOUR_LINKEDIN)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Active-red?style=for-the-badge&logo=tryhackme)](https://tryhackme.com/p/seman2?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=641ce7bf906d&utm_source=copy&share_date=2026-12-16&sharerId=6b117c8af79658e04c1fddec)
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?style=for-the-badge&logo=github)](https://github.com/seman2-Dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/md-semanto-bolbol)
 
 ## 👤 About Me
 
@@ -21,10 +21,10 @@ I am an aspiring **SOC Analyst** documenting my daily learning, practical invest
 
 | Metric | Count |
 | -------- | ------- |
-| **Current Learning Streak** | **13 Days** 🔥 |
-| **TryHackMe Rooms Completed** | **50+** 🏅 |
+| **Current Learning Streak** | **15 Days** 🔥 |
+| **TryHackMe Rooms Completed** | **55+** 🏅 |
 | **SOC Simulations Completed** | **3+** |
-| **Investigation Reports Written** | **3** |
+| **Investigation Reports Written** | **66+** |
 
 ## 🌟 Featured Portfolios & Writeups
 
