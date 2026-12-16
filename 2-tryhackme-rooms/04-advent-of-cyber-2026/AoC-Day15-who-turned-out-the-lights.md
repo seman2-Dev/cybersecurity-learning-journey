@@ -1,0 +1,51 @@
+# Who Turned Out the Lights?
+
+**Category:** Network Traffic Analysis, SOC, Incident Response
+**Date Completed:** Dec 15, 2026 (Advent of Cyber 2026 - Day 15)
+**Room Link:** <https://tryhackme.com/room/whoturnedoutthelights>
+
+## Room Overview
+
+Learn network traffic analysis with Wireshark by investigating a blackout in Wareville caused by the "GET Bandits." The room covers fundamental packet analysis, reconstructing web conversations, and extracting attacker indicators from PCAP files.
+
+## Key Concepts Learned
+
+- **Network Traffic Fundamentals:** Understanding packets as data envelopes, source/destination IP addressing, protocols (HTTP, DNS, TCP), and PCAP recordings.
+- **Wireshark Interface & Filtering:** Navigating the packet list, packet details, and packet bytes panes; using display filters (`http`, `http.request.uri == "/login"`) to isolate relevant traffic.
+- **Stream Reconstruction:** Using "Follow > HTTP Stream" to reassemble fragmented packets into readable web conversations.
+- **Header & Credential Analysis:** Inspecting `User-Agent` headers to identify anomalous clients and extracting `Authorization` headers (Base64 credentials automatically decoded by Wireshark).
+- **Incident Investigation:** Pivoting from web requests to identify unauthorized control panel actions and hidden flags within server responses.
+
+## Practical Answers / Notes
+
+### Task 2: What Is Network Traffic
+
+- **Single "envelope" of data:** `Packet`
+- **"From" and "To" information:** `IP address`
+- **Saved recording of network traffic (4-letter term):** `PCAP`
+
+### Task 3: Getting Started With Wireshark (`training.pcapng`)
+
+- **Display filter for web traffic:** `http`
+- **Column showing destination computer:** `Destination`
+- **Single word in page `<title>` (via Follow HTTP Stream):** `welcome`
+- **Accepted login credentials:** Extracted from Packet 28 (`GET /login`) via `Hypertext Transfer Protocol` → `Authorization` → `Credentials` line (rejected request was Packet 16 with 401 Unauthorized).
+
+### Task 4: Catching the GET Bandits (`blackout.pcapng`)
+
+- **Attacker User-Agent:** `GET-Bandits/1.0`
+- **Page requested to cut the power:** `/admin/blackout`
+- **Admin login credentials:** `gridops:black0ut`
+- **Flag found (following streams / `/checkin?id=6`):** `THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}`
+
+## Tools Used
+
+- Wireshark (Display Filters, Packet Details, Follow HTTP Stream, Packet Bytes)
+- TryHackMe Lab Environment (Linux Desktop)
+
+## SOC Analyst Perspective (Key Takeaways)
+
+- **PCAP Analysis is Network CCTV:** Raw packet captures are essential during incident response and post-breach forensics to reconstruct exactly what an attacker did.
+- **Triage Through Filtering:** Real-world captures contain massive amounts of noise. Mastering display filters to isolate protocols or URIs (e.g., `/login`, `/admin`) is a core SOC triage skill.
+- **Indicator Extraction:** Anomalous `User-Agent` strings and unauthorized `POST`/`GET` requests to sensitive endpoints are high-fidelity alerts for SIEM detection rules.
+- **Encoding ≠ Encryption:** Base64 in HTTP `Authorization` headers is trivially reversible. Attackers using cleartext HTTP for admin panels expose credentials in transit, which defenders can read directly in tools like Wireshark.
