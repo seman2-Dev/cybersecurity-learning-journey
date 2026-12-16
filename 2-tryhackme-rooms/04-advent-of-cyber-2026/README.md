@@ -8,7 +8,7 @@ This folder contains my daily notes, solutions, and key learnings from the TryHa
 
 | Status | Days Completed |
 | :--- | :--- |
-| **Current Status** | **13 / 25 Days Completed** 🔥 |
+| **Current Status** | **15 / 25 Days Completed** 🔥 |
 | **Focus Areas** | Web Exploitation, Cryptography, OSINT, SOC, Linux |
 
 ---
@@ -37,6 +37,11 @@ This folder contains my daily notes, solutions, and key learnings from the TryHa
 | **Day 11** | Say the Magic Words | Cryptography, Decoding | [Read Notes](./AoC-Day11-Say-the-Magic-Words.md) |
 | **Day 12** | Last Cookie Standing | Web Exploitation, Session Hijacking | [Read Notes](./AoC-Day12-Last-Cookie-Standing.md) |
 | **Day 13** | Neighbourhood Watch | SOC Simulator, Incident Response | [Read Notes](./AoC-Day13-Neighbourhood-Watch.md) |
+| **Day 14** | The Pickpocket | Info Stealers, Browser Passwords, MFA | [Read Notes](./AoC-Day14-The-Pickpocket.md) |
+
+### 📅 Week 3
+
+| **Day 15** | Who Turned Out the Lights? | Wireshark, PCAP Analysis, HTTP Streams | [Read Notes](./AoC-Day15-who-turned-out-the-lights.md) |
 
 *(Note: I will continue to update this index as I progress through Days 14-25!)*
 
