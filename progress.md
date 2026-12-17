@@ -11,15 +11,18 @@
 | Day 11 | 2026-12-12 | ✅ | AoC Rooms, Web Security, SQL Injection basics |
 | Day 12 | 2026-12-13 | ✅ | SOC Simulator, Threat Hunting, RDP Lateral Movement |
 | Day 13 | 2026-12-14 | ✅ | Repository Setup, AoC Index, Full Portfolio Structuring |
+| Day 14 | 2026-12-15| ✅ | Info Stealers, Browser Passwords, MFA |
+| Day 15 | 2026-12-16 | ✅ | Network Traffic Analysis / SOC / IR |
+| Day 16 | 2026-12-17 | ✅ | Phishing Analysis Fundamentals, Windows Basics, Enumeration & Brute Force (AoC Day 16 final step pending) |
 
 ## 📊 Overall Summary
 
-- **Total Active Days:** 13
-- **Rooms Completed:** 50+
-- **AoC 2026 Progress:** 13/25 Days Completed
-- **SOC Simulations:** 3+
-- **Investigation Reports:** 3
-- **Current Streak:** 13 days 🔥
+- **Total Active Days:** 16
+- **Rooms Completed:** 59+
+- **AoC 2026 Progress:** 16/25 Days Completed
+- **SOC Simulations:** 6+
+- **Investigation Reports:** 90+
+- **Current Streak:** 16 days 🔥
 
 ## ✅ Documentation Checklist
 

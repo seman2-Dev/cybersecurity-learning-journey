@@ -38,6 +38,7 @@ This folder contains my daily notes, solutions, and key learnings from the TryHa
 | **Day 12** | Last Cookie Standing | Web Exploitation, Session Hijacking | [Read Notes](./AoC-Day12-Last-Cookie-Standing.md) |
 | **Day 13** | Neighbourhood Watch | SOC Simulator, Incident Response | [Read Notes](./AoC-Day13-Neighbourhood-Watch.md) |
 | **Day 14** | The Pickpocket | Info Stealers, Browser Passwords, MFA | [Read Notes](./AoC-Day14-The-Pickpocket.md) |
+| **Day 16** | Footprints in the Snow | SSH Brute-Force, Linux Auth Logs, Hydra | [Read Notes](./AoC-Day16-Footprints-in-the-Snow.md) |
 
 ### 📅 Week 3
 
