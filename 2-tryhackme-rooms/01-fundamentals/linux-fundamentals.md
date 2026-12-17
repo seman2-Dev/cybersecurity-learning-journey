@@ -1,45 +1,31 @@
 # Linux Fundamentals
 
-**Date Completed:** 2026-12-03
-**Category:** Operating System
-**Difficulty:** Easy
+**Category:** Linux
+**Date Completed:** December 2024
+**Room Link:** <https://tryhackme.com/room/linuxfundamentalspart1> (or part 2/3)
 
 ## Room Overview
 
-Foundational Linux skills for cybersecurity: command-line navigation, file system, permissions, and basic user management.
+A foundational room covering essential Linux command-line skills needed for navigating the file system and searching for specific data within files.
 
-## Learning Objectives
+## Key Concepts Learned
 
-- Navigate Linux filesystem
-- Manage files and directories
-- Understand permissions
-- Basic user management
+- **File System Navigation:** Using `cd` (change directory) and `ls` (list) to move around the Linux OS.
+- **Reading Files:** Using `cat` to output the contents of a file to the terminal.
+- **Text Searching:** Using `grep` to search for specific strings or patterns within files.
+- **File Searching:** Using the `find` command to locate files based on name or type.
 
-## Key Concepts
+## Practical Answers / Notes
 
-1. **Filesystem**: `/`, `/home`, `/etc`, `/var`, `/bin`, `/usr`
-2. **Commands**: `ls`, `cd`, `pwd`, `cat`, `mkdir`, `rm`, `cp`, `mv`, `find`, `grep`
-3. **Permissions**: `rwx` for user/group/other
-4. **chmod**: symbolic (`u+x`) and numeric (`755`)
+- Navigated the home directory and used `ls` to view folders.
+- Identified that `folder4` contained a file.
+- Used `cat` to read the file inside `folder4`, finding `Hello World!`.
+- Used the command `grep "THM" access.log` to search a large log file for a specific pattern, revealing the flag: `THM{ACCESS}`.
 
 ## Tools Used
 
-- Linux Terminal (Ubuntu / Kali)
-- TryHackMe AttackBox
+- Linux Terminal (Bash)
 
-## Practical Experience
+## SOC Analyst Perspective (Key Takeaways)
 
-- Created directory structures
-- Used `find` to locate files by name/type
-- Used `grep` to search file contents
-- Changed permissions with both chmod syntaxes
-
-## What I Learned
-
-- `find` + `grep` combo is powerful for log investigation
-- File permissions matter for privilege escalation
-
-## Further Learning Resources
-
-- `man` pages
-- OverTheWire: Bandit
+The command line is a SOC Analyst's primary weapon. Log files on servers are massive, and opening them in a text editor is inefficient. Mastery of `grep` and `find` (or their Windows equivalents like `findstr` and PowerShell commands) is essential for quickly parsing logs, identifying Indicators of Compromise (IoCs), and responding to incidents.
