@@ -14,6 +14,7 @@
 | Day 14 | 2026-12-15| ✅ | Info Stealers, Browser Passwords, MFA |
 | Day 15 | 2026-12-16 | ✅ | Network Traffic Analysis / SOC / IR |
 | Day 16 | 2026-12-17 | ✅ | Phishing Analysis Fundamentals, Windows Basics, Enumeration & Brute Force (AoC Day 16 final step pending) |
+| Day 18 | 2026-12-18 | ✅ | AoC Day 18: Homemade (LOTL, ClickFix, Sysmon Log Analysis, Persistence) |
 
 ## 📊 Overall Summary
 
