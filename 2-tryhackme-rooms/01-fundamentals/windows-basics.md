@@ -8,6 +8,19 @@
 
 This room introduces the Windows operating system through a hands-on onboarding scenario at the fictional company TryHatMe. It covers navigating the Windows interface, managing files and applications, checking system information, and using built-in security and monitoring tools.
 
+## 🛠️ Commands & Steps Used (GUI + Optional PowerShell)
+
+| # | Action / Command | Purpose / Result |
+| :-: | :--- | :--- |
+| 1 | Settings → System → About your PC | Device `TryHatMe`, RAM `4.00 GB`, Windows Server 2019 (1809) |
+| 2 | Open `Welcome.txt` in File Explorer | Flag `THM{welcome_to_tryhatme!}` |
+| 3 | Install & run `TryHatMeWelcome` | Flag `THM{your_first_day!}` |
+| 4 | Task Manager → Users tab | Logged-in account `Administrator` |
+| 5 | Windows Security → Virus & threat protection → Custom scan | Detected `tryhatmemaldoc.txt` |
+| 6 | Control Panel / Settings check | Region: United States |
+| 7 | `systeminfo` / `Get-ComputerInfo` *(optional CLI)* | Verify OS/RAM |
+| 8 | `Start-MpScan -ScanType CustomScan -ScanPath "C:\Path"` *(optional)* | CLI Defender scan |
+
 ## Key Concepts Learned
 
 - Windows desktop, taskbar, Start menu, Search, and Task View
