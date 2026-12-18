@@ -38,6 +38,34 @@ Learn network traffic analysis with Wireshark by investigating a blackout in War
 - **Admin login credentials:** `gridops:black0ut`
 - **Flag found (following streams / `/checkin?id=6`):** `THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}`
 
+## 🛠️ Commands & Steps Used (Wireshark GUI + Optional CLI)
+
+| # | Action / Filter | Purpose / Result |
+| :-: | :--- | :--- |
+| 1 | Open `training.pcapng` in Wireshark | Load training capture |
+| 2 | Display filter: `http` | Isolate web traffic only |
+| 3 | Inspect packet list → `Destination` column | Identify destination hosts |
+| 4 | Compare Packet 16 (`401 Unauthorized`) vs Packet 28 (`GET /login`) | Failed vs accepted login |
+| 5 | Right-click Packet 28 → **Follow → HTTP Stream** | Reconstruct page; `<title>` = `welcome` |
+| 6 | Expand `Hypertext Transfer Protocol → Authorization → Credentials` | Extract accepted login credentials |
+| 7 | Open `blackout.pcapng` → filter `http` | Focus on blackout traffic |
+| 8 | Inspect `User-Agent` header | Attacker UA = `GET-Bandits/1.0` |
+| 9 | Filter `http.request.uri == "/admin/blackout"` | Power-cut request; creds `gridops:black0ut` |
+| 10 | Follow stream to `/checkin?id=6` | Flag: `THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}` |
+
+**Optional CLI equivalents (tshark):**
+
+```bash
+# List HTTP requests
+tshark -r training.pcapng -Y "http.request" -T fields -e frame.number -e http.request.method -e http.request.uri
+
+# Find attacker User-Agent
+tshark -r blackout.pcapng -Y 'http.user_agent contains "Bandits"' -T fields -e http.user_agent
+
+# Find blackout request + auth header
+tshark -r blackout.pcapng -Y 'http.request.uri == "/admin/blackout"' -T fields -e http.request.uri -e http.authorization
+```
+
 ## Tools Used
 
 - Wireshark (Display Filters, Packet Details, Follow HTTP Stream, Packet Bytes)
