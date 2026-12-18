@@ -44,6 +44,7 @@ This folder contains my daily notes, solutions, and key learnings from the TryHa
 | **Day 15** | Who Turned Out the Lights? | Wireshark, PCAP Analysis, HTTP Streams | [Read Notes](./AoC-Day15-who-turned-out-the-lights.md) |
 | **Day 16** | Footprints in the Snow | SSH Brute-Force, Linux Auth Logs | [Read Notes](./AoC-Day16-Footprints-in-the-Snow.md) |
 | **Day 17** | Unwrap the Evidence | Digital Forensics, Magic Bytes, EXIF, Binwalk | [Read Notes](./AoC-Day17-Unwrap-the-Evidence.md) |
+| **Day 18** | Homemade | Living Off the Land, ClickFix, Sysmon Analysis | [Read Notes](./AoC-Day18-Homemade.md) |
 
 *(Note: I will continue to update this index as I progress through Days 14-25!)*
 
