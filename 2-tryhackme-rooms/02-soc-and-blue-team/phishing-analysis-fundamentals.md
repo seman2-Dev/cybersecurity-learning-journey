@@ -12,6 +12,25 @@ This room introduces the foundational skills required to inspect and analyze sus
 
 ---
 
+## 🛠️ Commands & Steps Used (Tier-1 Workflow)
+
+| # | Command / Action | Purpose / Result |
+| :-: | :--- | :--- |
+| 1 | Save raw email as `email.eml` (do not click links) | Preserve evidence |
+| 2 | `cat email.eml \| head -60` | View raw headers/body |
+| 3 | `grep -i "^Received:" email.eml` | Trace hops bottom-up to origin IP |
+| 4 | `grep -iE "^(From\|Return-Path\|Reply-To\|Message-ID\|Authentication-Results):" email.eml` | Compare sender alignment & SPF/DKIM/DMARC |
+| 5 | Extract URLs & defang (`hxxp://domain[.]com`) | Safe IOC sharing |
+| 6 | `base64 -d attachment.b64 > attachment.bin` | Decode Base64 attachment |
+| 7 | `sha256sum attachment.bin` | Hash for VirusTotal lookup |
+| 8 | VirusTotal / URLScan.io / MXToolbox | Reputation & header validation |
+| 9 | CyberChef → "Defang URL" / "Extract URLs" | Clean IOCs |
+| 10 | Verdict: Benign / Spam / Phishing / Credential Harvesting / Malware | Document + escalate/purge/block |
+
+> Note: Exact task answers for this room were not captured in the chat; fill from lab if required.
+
+---
+
 ## Key Concepts Learned
 
 - Structure of an email: Envelope, Headers (`From`, `Return-Path`, `Received`, `Reply-To`), Body, Attachments
