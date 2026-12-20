@@ -15,21 +15,22 @@
 | Day 15 | 2026-12-16 | ✅ | Network Traffic Analysis / SOC / IR |
 | Day 16 | 2026-12-17 | ✅ | Phishing Analysis Fundamentals, Windows Basics, Enumeration & Brute Force (AoC Day 16 final step pending) |
 | Day 18 | 2026-12-18 | ✅ | AoC Day 18: Homemade (LOTL, ClickFix, Sysmon Log Analysis, Persistence) |
+| Day 19 | 2026-12-20 | ✅ | 10 rooms: Battle Plan, Sec Eng Intro, Security Principles, Flip, Friday Overtime, Basic Malware RE, Classic Passwd, Phantom Fob, Security Analyst Intro, SQ2: Box Office |
 
 ## 📊 Overall Summary
 
-- **Total Active Days:** 16
-- **Rooms Completed:** 59+
-- **AoC 2026 Progress:** 16/25 Days Completed
+- **Total Active Days:** 19
+- **Rooms Completed:** 70+
+- **AoC 2026 Progress:** 19/25 Days Completed
 - **SOC Simulations:** 6+
 - **Investigation Reports:** 90+
-- **Current Streak:** 16 days 🔥
+- **Current Streak:** 19 days 🔥
 
 ## ✅ Documentation Checklist
 
 - [x] GitHub Public Repository Created
 - [x] Advanced Folder Structure Ready (Categorized)
-- [x] Daily learning logs (Updated till Day 13)
+- [x] Daily learning logs (Updated till Day 19)
 - [x] 50+ Room badges documented
 - [x] Advent of Cyber 2026 Index created
 - [x] 3 investigation reports
