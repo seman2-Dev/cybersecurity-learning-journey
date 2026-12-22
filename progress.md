@@ -16,15 +16,16 @@
 | Day 16 | 2026-12-17 | ✅ | Phishing Analysis Fundamentals, Windows Basics, Enumeration & Brute Force (AoC Day 16 final step pending) |
 | Day 18 | 2026-12-18 | ✅ | AoC Day 18: Homemade (LOTL, ClickFix, Sysmon Log Analysis, Persistence) |
 | Day 19 | 2026-12-20 | ✅ | 10 rooms: Battle Plan, Sec Eng Intro, Security Principles, Flip, Friday Overtime, Basic Malware RE, Classic Passwd, Phantom Fob, Security Analyst Intro, SQ2: Box Office |
+| Day 21 | 2026-12-22 | ✅ | AoC Day 21: Top of the Stairs (Linux PrivEsc, sudo CVE-2025-32463) |
 
 ## 📊 Overall Summary
 
-- **Total Active Days:** 19
-- **Rooms Completed:** 70+
-- **AoC 2026 Progress:** 19/25 Days Completed
+- **Total Active Days:** 21
+- **Rooms Completed:** 84+
+- **AoC 2026 Progress:** 21/25 Days Completed
 - **SOC Simulations:** 6+
 - **Investigation Reports:** 90+
-- **Current Streak:** 19 days 🔥
+- **Current Streak:** 21 days 🔥
 
 ## ✅ Documentation Checklist
 

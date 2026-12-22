@@ -45,6 +45,7 @@ This folder contains my daily notes, solutions, and key learnings from the TryHa
 | **Day 16** | Footprints in the Snow | SSH Brute-Force, Linux Auth Logs | [Read Notes](./AoC-Day16-Footprints-in-the-Snow.md) |
 | **Day 17** | Unwrap the Evidence | Digital Forensics, Magic Bytes, EXIF, Binwalk | [Read Notes](./AoC-Day17-Unwrap-the-Evidence.md) |
 | **Day 18** | Homemade | Living Off the Land, ClickFix, Sysmon Analysis | [Read Notes](./AoC-Day18-Homemade.md) |
+| **Day 21** | Top of the Stairs | Linux PrivEsc, SUID, CVE-2025-32463 | [Read Notes](./AoC-Day21-Top-of-the-Stairs.md) |
 
 *(Note: I will continue to update this index as I progress through Days 14-25!)*
 
