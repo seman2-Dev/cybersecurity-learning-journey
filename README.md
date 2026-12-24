@@ -22,8 +22,8 @@ I am an aspiring **SOC Analyst** documenting my daily learning, practical invest
 | Metric | Count |
 | -------- | ------- |
 | **Current Learning Streak** | **21 Days** 🔥 |
-| **TryHackMe Rooms Completed** | **84+** 🏅 |
-| **SOC Simulations Completed** | **6+** |
+| **TryHackMe Rooms Completed** | **100+** 🏅 |
+| **SOC Simulations Completed** | **7+** |
 | **Investigation Reports Written** | **90+** |
 
 ## 🌟 Featured Portfolios & Writeups
