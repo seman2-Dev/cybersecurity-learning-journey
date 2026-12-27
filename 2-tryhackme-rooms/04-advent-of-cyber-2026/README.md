@@ -51,6 +51,7 @@ This folder contains my daily notes, solutions, and key learnings from the TryHa
 | **Day 20** | Casing the Joint | Nmap, UDP Scan, Port Knocking | [Read Notes](./AoC-Day20-Casing-the-Joint.md) |
 | **Day 21** | Top of the Stairs | Linux PrivEsc, SUID, CVE-2025-32463 | [Read Notes](./AoC-Day21-Top-of-the-Stairs.md) |
 | **Day 22** | Booby-Trapped Invite | Indirect Prompt Injection, AI Agent | [Read Notes](./AoC-Day22-Booby-Trapped-Invite.md) |
+| **Day 23** | IAM Home Alone | AWS IAM, S3, Lambda, Role Chaining | [Read Notes](./AoC-Day23-Iam-Home-Alone.md) |
 
 *(Note: Days 23–25 will be added as I complete them!)*
 

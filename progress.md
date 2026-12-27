@@ -29,6 +29,8 @@
 | Day 19 | 2026-12-20 | ✅ | **10 rooms**: Battle Plan, Security Engineer Intro, Security Principles, Flip, Friday Overtime, Basic Malware RE, Classic Passwd, Phantom Fob, Security Analyst Intro, SQ2: Box Office |
 | Day 20 | 2026-12-21 | ✅ | **15 rooms**: AoC Day 20 (Casing the Joint) + 0x41haz, Agentory, All in One, Heartbleed, Infinity Pool, Just a VPN Login, Lost Fortune Included, Management Wants a Word, B1t Recovery, SQ3, SQ4, SQ8, TakeOver, The Interview |
 | Day 21 | 2026-12-22 | ✅ | **17 rooms**: AoC Day 21 (Top of the Stairs) + AoC Day 22 (Booby-Trapped Invite) + Capture Returns, Carpe Diem 1, Crypto Failures, Packed Light, Chrome, Grand Larceny Auto, Grand Larceny Auto II, Rabbit Hole, Sea Surfer, Year of the Fox, Year of the Owl, Adventure Time, Fusion Corp, Hamlet, Misguided Ghosts |
+| Day 22 | 2026-12-23 | ✅ | 4 rooms: CherryBlossom, Do Not Disturb, Fool's Mate Revenge, The Hollow Shell |
+| Day 23 | 2026-12-24 | ✅ | AoC Day 23: IAM Home Alone (AWS IAM, S3, Lambda, Role Chaining) |
 
 ---
 
@@ -36,12 +38,12 @@
 
 | Metric | Value |
 | :--- | :--- |
-| **Total Active Days** | **21** |
-| **AoC 2026 Progress** | **22 / 25 Days Completed** (88%) 🏆 |
-| **Total Rooms Completed (approx.)** | **100+** 🔥 |
+| **Total Active Days** | **23** |
+| **AoC 2026 Progress** | **23 / 25 Days Completed** (92%) 🏆 |
+| **Total Rooms Completed (approx.)** | **105+** 🔥 |
 | **Investigation Reports (SOC)** | 90+ |
 | **SOC Simulations** | 7+ |
-| **Current Streak** | **21 days** 🔥 |
+| **Current Streak** | **23 days** 🔥 |
 
 ---
 
@@ -71,7 +73,7 @@
 | Day 20 | Casing the Joint | ✅ |
 | Day 21 | Top of the Stairs | ✅ |
 | Day 22 | Booby-Trapped Invite | ✅ |
-| Day 23 | *(pending)* | ⏳ |
+| Day 23 | I am Home Alone | ✅ |
 | Day 24 | *(pending)* | ⏳ |
 | Day 25 | *(pending)* | ⏳ |
 
